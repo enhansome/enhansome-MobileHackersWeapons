@@ -21,7 +21,7 @@
                 "open_issues": 513,
                 "owner": "meta",
                 "repo": "flipper",
-                "stars": 13444,
+                "stars": 13443,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:58:28.679Z"
@@ -87,10 +87,10 @@
                 "language": "Ruby",
                 "license": "NOASSERTION",
                 "last_commit": "2026-11-27T18:00:03Z",
-                "open_issues": 599,
+                "open_issues": 602,
                 "owner": "rapid7",
                 "repo": "metasploit-framework",
-                "stars": 39689,
+                "stars": 39696,
                 "topics": [
                   "hacktoberfest"
                 ]
@@ -113,7 +113,7 @@
                 "open_issues": 890,
                 "owner": "zaproxy",
                 "repo": "zaproxy",
-                "stars": 16296,
+                "stars": 16309,
                 "topics": [
                   "appsec",
                   "dast",
@@ -170,7 +170,7 @@
                 "open_issues": 52,
                 "owner": "dstotijn",
                 "repo": "hetty",
-                "stars": 12561,
+                "stars": 12558,
                 "topics": [
                   "bugbounty",
                   "http",
@@ -219,11 +219,11 @@
                 "id": 140466708,
                 "language": "Python",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-25T21:04:42Z",
+                "last_commit": "2026-11-27T21:36:14Z",
                 "open_issues": 46,
                 "owner": "frida",
                 "repo": "frida-tools",
-                "stars": 545,
+                "stars": 546,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:58:28.679Z"
@@ -244,7 +244,7 @@
                 "open_issues": 27,
                 "owner": "Nightbringer21",
                 "repo": "fridump",
-                "stars": 864,
+                "stars": 863,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:58:28.679Z"
@@ -261,11 +261,11 @@
                 "id": 9405122,
                 "language": "Meson",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-26T19:06:03Z",
+                "last_commit": "2026-11-27T23:00:39Z",
                 "open_issues": 1968,
                 "owner": "frida",
                 "repo": "frida",
-                "stars": 23039,
+                "stars": 23056,
                 "topics": [
                   "frida",
                   "instrumentation",
@@ -290,7 +290,7 @@
                 "open_issues": 2204,
                 "owner": "NationalSecurityAgency",
                 "repo": "ghidra",
-                "stars": 101512,
+                "stars": 101576,
                 "topics": [
                   "disassembler",
                   "reverse-engineering",
@@ -368,7 +368,7 @@
                 "open_issues": 7,
                 "owner": "MobSF",
                 "repo": "Mobile-Security-Framework-MobSF",
-                "stars": 22365,
+                "stars": 22373,
                 "topics": [
                   "android-security",
                   "api-testing",
@@ -405,11 +405,11 @@
                 "id": 6930489,
                 "language": "C++",
                 "license": "MIT",
-                "last_commit": "2026-11-27T17:35:41Z",
+                "last_commit": "2026-11-28T17:36:02Z",
                 "open_issues": 261,
                 "owner": "meta",
                 "repo": "watchman",
-                "stars": 13774,
+                "stars": 13777,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:58:28.679Z"
@@ -664,7 +664,7 @@
                 "open_issues": 106,
                 "owner": "AloneMonkey",
                 "repo": "frida-ios-dump",
-                "stars": 4016,
+                "stars": 4018,
                 "topics": [
                   "decrypted",
                   "dumpdecrypted",
@@ -687,11 +687,11 @@
                 "id": 146060123,
                 "language": "Go",
                 "license": "MIT",
-                "last_commit": "2026-11-27T09:04:21Z",
-                "open_issues": 9,
+                "last_commit": "2026-11-28T08:26:58Z",
+                "open_issues": 10,
                 "owner": "blacktop",
                 "repo": "ipsw",
-                "stars": 3964,
+                "stars": 3966,
                 "topics": [
                   "apple",
                   "class-dump",
@@ -727,11 +727,11 @@
                 "id": 41870517,
                 "language": "Swift",
                 "license": "MIT",
-                "last_commit": "2026-11-27T18:38:40Z",
+                "last_commit": "2026-11-28T00:40:33Z",
                 "open_issues": 203,
                 "owner": "meta",
                 "repo": "idb",
-                "stars": 5435,
+                "stars": 5436,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:58:28.679Z"
@@ -985,7 +985,7 @@
                 "open_issues": 78,
                 "owner": "iBotPeaches",
                 "repo": "Apktool",
-                "stars": 27396,
+                "stars": 27404,
                 "topics": [
                   "9patch",
                   "android",
@@ -1013,7 +1013,7 @@
                 "open_issues": 5,
                 "owner": "androguard",
                 "repo": "androguard",
-                "stars": 6464,
+                "stars": 6466,
                 "topics": [
                   "android",
                   "dalvik",
@@ -1041,7 +1041,7 @@
                 "open_issues": 378,
                 "owner": "pxb1988",
                 "repo": "dex2jar",
-                "stars": 13155,
+                "stars": 13156,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:58:28.679Z"
@@ -1059,10 +1059,10 @@
                 "language": "Java",
                 "license": "Apache-2.0",
                 "last_commit": "2026-11-25T22:02:06Z",
-                "open_issues": 473,
+                "open_issues": 474,
                 "owner": "skylot",
                 "repo": "jadx",
-                "stars": 52068,
+                "stars": 52080,
                 "topics": [
                   "android",
                   "decompiler",
@@ -1088,7 +1088,7 @@
                 "open_issues": 248,
                 "owner": "java-decompiler",
                 "repo": "jd-gui",
-                "stars": 15234,
+                "stars": 15235,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:58:28.679Z"
@@ -1109,7 +1109,7 @@
                 "open_issues": 77,
                 "owner": "bytedance",
                 "repo": "btrace",
-                "stars": 2560,
+                "stars": 2559,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:58:28.679Z"
@@ -1220,7 +1220,7 @@
                 "open_issues": 59,
                 "owner": "mstrobel",
                 "repo": "procyon",
-                "stars": 1230,
+                "stars": 1229,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:58:28.679Z"
@@ -1306,10 +1306,10 @@
                 "language": "Java",
                 "license": "NOASSERTION",
                 "last_commit": "2026-11-05T09:38:22Z",
-                "open_issues": 662,
+                "open_issues": 665,
                 "owner": "termux",
                 "repo": "termux-app",
-                "stars": 65840,
+                "stars": 65918,
                 "topics": [
                   "android",
                   "hacktoberfest",
@@ -1333,10 +1333,10 @@
                 "language": "Kotlin",
                 "license": "GPL-3.0",
                 "last_commit": "2026-11-24T06:21:30Z",
-                "open_issues": 65,
+                "open_issues": 62,
                 "owner": "topjohnwu",
                 "repo": "Magisk",
-                "stars": 64365,
+                "stars": 64380,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:58:28.679Z"
@@ -1354,10 +1354,10 @@
                 "language": "C",
                 "license": "Apache-2.0",
                 "last_commit": "2026-11-26T20:25:25Z",
-                "open_issues": 2965,
+                "open_issues": 2966,
                 "owner": "Genymobile",
                 "repo": "scrcpy",
-                "stars": 155936,
+                "stars": 156008,
                 "topics": [
                   "android",
                   "c",
@@ -1446,7 +1446,7 @@
                 "open_issues": 16,
                 "owner": "chrisk44",
                 "repo": "Hijacker",
-                "stars": 2600,
+                "stars": 2599,
                 "topics": [
                   "aircrack",
                   "airodump-ng",
@@ -1473,10 +1473,10 @@
                 "language": "Java",
                 "license": "GPL-3.0",
                 "last_commit": "2026-11-23T17:56:51Z",
-                "open_issues": 46,
+                "open_issues": 47,
                 "owner": "emanuele-f",
                 "repo": "PCAPdroid",
-                "stars": 5304,
+                "stars": 5309,
                 "topics": [
                   "android",
                   "capture-traffic",
@@ -1582,7 +1582,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-27T19:08:36.629Z",
+    "last_updated": "2026-11-28T17:45:01.902Z",
     "original_repository_info": {
       "archived": false,
       "description": "Mobile Hacker's Weapons / A collection of cool tools used by Mobile hackers. Happy hacking , Happy bug-hunting",
